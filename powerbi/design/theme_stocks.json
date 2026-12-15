@@ -1,0 +1,37 @@
+{
+  "name": "Analyse des stocks",
+  "dataColors": ["#257DE0", "#F47230", "#00B894", "#6A4CE2", "#F2A600", "#EC4647", "#EE7FAC", "#008A17"],
+  "foreground": "#1F2A44",
+  "foregroundNeutralSecondary": "#5E6A82",
+  "background": "#FFFFFF",
+  "tableAccent": "#257DE0",
+  "good": "#00B894",
+  "bad": "#EC4647",
+  "neutral": "#F2A600",
+  "textClasses": {
+    "title": { "fontFace": "Segoe UI Semibold", "fontSize": 12, "color": "#1F2A44" },
+    "callout": { "fontFace": "Segoe UI Semibold", "fontSize": 24, "color": "#1F2A44" },
+    "label": { "fontFace": "Segoe UI", "fontSize": 10, "color": "#5E6A82" },
+    "header": { "fontFace": "Segoe UI Semibold", "fontSize": 12, "color": "#1F2A44" }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{ "show": false }],
+        "border": [{ "show": false }],
+        "dropShadow": [{ "show": false }],
+        "visualHeader": [{ "show": false }],
+        "title": [{ "show": true, "fontFamily": "Segoe UI Semibold", "fontSize": 12, "fontColor": { "solid": { "color": "#1F2A44" } } }],
+        "categoryAxis": [{ "showAxisTitle": false, "gridlineShow": false, "labelColor": { "solid": { "color": "#5E6A82" } }, "fontSize": 12 }],
+        "valueAxis": [{ "showAxisTitle": false, "gridlineColor": { "solid": { "color": "#EEF1F6" } }, "labelColor": { "solid": { "color": "#5E6A82" } }, "fontSize": 12 }],
+        "labels": [{ "color": { "solid": { "color": "#1F2A44" } }, "fontSize": 12 }]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#F4F6FA" } }, "transparency": 0 }],
+        "outspace": [{ "color": { "solid": { "color": "#E9EDF3" } } }]
+      }
+    }
+  }
+}
