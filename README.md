@@ -45,8 +45,8 @@ Pendant trois ans, j'ai été assistant directeur d'une succursale de peinture, 
 
 ## Constats
 
-1. **L'argent est concentré dans la peinture intérieure.** Elle représente 71,1 % de la valeur du stock (190 108 \$ sur 267 439 \$). Suivent la peinture extérieure (15,5 %) et l'équipement de pulvérisation Graco (7,6 %).
-2. **15,2 % du stock ne bouge plus.** 27 produits n'ont eu aucune vente depuis plus de 180 jours, pour une valeur de 40 555 \$. Plus de la moitié (15) sont des produits discontinués. Pour la peinture seule (page 2 du tableau de bord), cela représente 21 produits et 39 489 \$, soit 16,8 % du stock de peinture : les formats 5 gallons en font 62 %, et les gammes Dulux Ultra et Dulux Climat plus de la moitié.
+1. **L'argent est concentré dans la peinture intérieure.** Elle représente 71,1 % de la valeur du stock (190 108 &#36; sur 267 439 &#36;). Suivent la peinture extérieure (15,5 %) et l'équipement de pulvérisation Graco (7,6 %).
+2. **15,2 % du stock ne bouge plus.** 27 produits n'ont eu aucune vente depuis plus de 180 jours, pour une valeur de 40 555 &#36;. Plus de la moitié (15) sont des produits discontinués. Pour la peinture seule (page 2 du tableau de bord), cela représente 21 produits et 39 489 &#36;, soit 16,8 % du stock de peinture : les formats 5 gallons en font 62 %, et les gammes Dulux Ultra et Dulux Climat plus de la moitié.
 3. **Des produits clés risquent la rupture.** 28 produits actifs sont sous leur point de commande, dont 15 en classe A, comme le Dulux Diamant intérieur perle en base blanche, en gallon (7 en stock pour un point de commande de 11). La pompe Graco Ultra 650 XT est en rupture complète.
 4. **La demande est très saisonnière.** Mai à août génère 42,6 % des ventes annuelles, et 66,9 % des ventes de peinture extérieure.
 5. **Les livraisons sont fiables, mais concentrées.** 98,7 % des quantités commandées sont reçues et les rejets sont presque nuls. Le risque de rupture vient donc surtout du niveau des commandes, pas des fournisseurs. En revanche, 97,6 % des achats passent par le Centre de distribution Dulux : le magasin dépend presque entièrement d'un seul fournisseur.
