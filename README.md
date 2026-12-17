@@ -46,19 +46,17 @@ Pendant trois ans, j'ai été assistant directeur d'une succursale de peinture, 
 ## Constats
 
 1. **L'argent est concentré dans la peinture intérieure.** Elle représente 71,1 % de la valeur du stock (190 108 &#36; sur 267 439 &#36;). Suivent la peinture extérieure (15,5 %) et l'équipement de pulvérisation Graco (7,6 %).
-2. **15,2 % du stock ne bouge plus.** 27 produits n'ont eu aucune vente depuis plus de 180 jours, pour une valeur de 40 555 &#36; . Plus de la moitié (15) sont des produits discontinués. Pour la peinture seule (page 2 du tableau de bord), cela représente 21 produits et 39 489 &#36;, soit 16,8 % du stock de peinture : les formats 5 gallons en font 62 %, et les gammes Dulux Ultra et Dulux Climat plus de la moitié.
+2. **15,2 % du stock ne bouge plus.** 27 produits n'ont eu aucune vente depuis plus de 180 jours, pour une valeur de 40 555 &#36;. Plus de la moitié (15) sont des produits discontinués. Pour la peinture seule (page 2 du tableau de bord), cela représente 21 produits et 39 489 &#36;, soit 16,8 % du stock de peinture : les formats 5 gallons en font 62 %, et les gammes Dulux Ultra et Dulux Climat plus de la moitié.
 3. **Des produits clés risquent la rupture.** 28 produits actifs sont sous leur point de commande, dont 15 en classe A, comme le Dulux Diamant intérieur perle en base blanche, en gallon (7 en stock pour un point de commande de 11). La pompe Graco Ultra 650 XT est en rupture complète.
 4. **La demande est très saisonnière.** Mai à août génère 42,6 % des ventes annuelles, et 66,9 % des ventes de peinture extérieure.
 5. **Les livraisons sont fiables, mais concentrées.** 98,7 % des quantités commandées sont reçues et les rejets sont presque nuls. Le risque de rupture vient donc surtout du niveau des commandes, pas des fournisseurs. En revanche, 97,6 % des achats passent par le Centre de distribution Dulux : le magasin dépend presque entièrement d'un seul fournisseur.
 
 ## Recommandations
 
-- **Liquider ou retourner** les produits à rotation lente, en commençant par les 5 gallons et les produits discontinués, qui immobilisent le plus d'argent.
-- **Réapprovisionner en priorité** les 15 produits de classe A sous leur point de commande.
-- **Augmenter le stock de peinture extérieure dès avril**, avant la haute saison, puis le réduire en septembre.
-- **Prévoir un plan de secours** pour les produits clés en cas de retard du Centre de distribution Dulux, compte tenu de la dépendance à ce fournisseur.
-- **Ajuster les points de commande** des produits de classe A pour tenir compte de la haute saison.
-- **Suivre chaque mois** la rotation, les jours de couverture et la liste des produits à risque avec ce tableau de bord.
+1. **Liquider les produits de peinture discontinués.** Les placer dans une zone de liquidation avec un rabais qui augmente au fil des semaines, et proposer les 5 gallons directement aux entrepreneurs peintres. Même avec un rabais important, la vente permet de récupérer leur coût.
+2. **Déplacer ou liquider les produits actifs à rotation lente.** Arrêter de les recommander, puis les transférer vers une succursale où ils se vendent mieux ; s'ils ne bougent toujours pas, les liquider à leur tour.
+3. **Commander en priorité les produits de classe A sous leur point de commande,** en commençant par ceux en rupture complète, comme la pompe Graco Ultra 650 XT.
+4. **Préparer l'été dès avril.** Augmenter les points de commande de la peinture extérieure avant la haute saison, et convenir avec le Centre de distribution Dulux, principal fournisseur du magasin, d'un plan en cas de retard de livraison.
 
 ## Aperçu
 
