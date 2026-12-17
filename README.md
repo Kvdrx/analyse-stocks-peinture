@@ -55,7 +55,7 @@ Pendant trois ans, j'ai été assistant directeur d'une succursale de peinture, 
 
 1. **Liquider les produits de peinture discontinués.** Les placer dans une zone de liquidation avec un rabais qui augmente au fil des semaines, et proposer les 5 gallons directement aux entrepreneurs peintres. Même avec un rabais important, la vente permet de récupérer leur coût.
 2. **Déplacer ou liquider les produits actifs à rotation lente.** Arrêter de les recommander, puis les transférer vers une succursale où ils se vendent mieux ; s'ils ne bougent toujours pas, les liquider à leur tour.
-3. **Préparer l'été dès avril.** Augmenter les points de commande des produits les plus vendus, surtout en peinture extérieure, et convenir avec le Centre de distribution Dulux d'un plan en cas de retard de livraison.
+3. **Préparer l'été dès avril.** Augmenter les points de commande des produits les plus vendus, surtout en peinture extérieure, et passer les commandes de la saison plus tôt.
 
 ## Aperçu
 
